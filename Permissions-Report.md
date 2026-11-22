@@ -1,0 +1,1 @@
+Scan a user-specified directory for files that are world-writable, have 777 permissions, or are executable by others when they probably shouldn’t be.
