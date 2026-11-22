@@ -1,0 +1,1 @@
+User provides a directory path. Report categorizes every file by its type, counts how many of each type exist, finds hidden files, identifies files with no extension, and flags any executables.
