@@ -1,0 +1,1 @@
+User picks a directory. Report shows overall disk health, top 10 largest subdirectories, and top 10 largest individual files.
