@@ -1,0 +1,1 @@
+Finds all .sh files under a directory, checks whether each is executable, reads the first comment lines as a description, counts lines of code, and reports the owner. Groups results into "ready to run" vs "not executable."
