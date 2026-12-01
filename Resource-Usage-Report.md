@@ -1,5 +1,5 @@
 Top 5 CPU hogs, top 5 memory hogs, total process counts, and processes owned by each user.
-
+'''
 #!/bin/bash
 resource_usage_report() {
 #resource usage report that takes info from uptime, free, and ps to give the user system information in a clear human readable format
@@ -33,3 +33,4 @@ resource_usage_report() {
     echo "--- Processes per User ---"
     ps -eo user --no-headers | sort | uniq -c | sort -rn
 }
+'''
