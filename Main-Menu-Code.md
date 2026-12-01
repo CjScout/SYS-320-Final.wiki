@@ -1,8 +1,6 @@
 ```
 #!/bin/bash
 
-# === source or define your 6 report functions above this point ===
-
 main_menu() {
     while true; do
         echo ""
