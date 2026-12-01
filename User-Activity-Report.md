@@ -1,6 +1,8 @@
 Report shows currently logged-in users, lists all system users from /etc/passwd, identifies which users have home directories, and scans /var/log/auth.log for failed login attempts.
 
-`user_activity_report() {
+
+```
+user_activity_report() {   
     echo "============================="
     echo "    User Activity Report"
     echo "    $(date)"
@@ -35,4 +37,5 @@ Report shows currently logged-in users, lists all system users from /etc/passwd,
     else
         echo "  Cannot read /var/log/auth.log (try running with sudo)"
     fi
-}`
+}
+```
